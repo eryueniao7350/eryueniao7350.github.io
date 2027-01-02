@@ -6,25 +6,38 @@
   <title>专业测速 · 隐私政策</title>
   <style>
     body{max-width:760px;margin:60px auto;padding:0 24px;font:17px/1.9 -apple-system,BlinkMacSystemFont,sans-serif;background:#f2f6f8;color:#152a35}
-    h1,h2{line-height:1.4} h2{margin-top:36px} a{color:#006e8c} .meta{color:#5c6e78}
+    h1,h2{line-height:1.4} h2{margin-top:36px} a{color:#006e8c} .meta{color:#5c6e78} li{margin-bottom:8px} body{overflow-wrap:anywhere}
   </style>
 </head>
 <body>
   <h1>专业测速 · 隐私政策</h1>
-  <p class="meta">更新日期：2026年12月16日</p>
+  <p class="meta">更新日期：2027年1月2日</p>
   <p>专业测速无需注册账号。此政策介绍应用进行网络测速和提供广告时的信息处理方式。</p>
   <h2>网络测速</h2>
-  <p>当你开始测速时，应用连接 Cloudflare 测速服务，测量下载速度、上传速度、延迟和抖动。提供网络服务需要处理网络请求，包括你的 IP 地址；Cloudflare 对该信息的处理受其隐私政策约束。测速会消耗流量，在移动网络下可能产生费用。</p>
-  <p>测速历史保存在设备的应用存储中，用于在应用内查看和比较。本应用没有将历史记录上传至开发者自有服务器。应用已关闭 Cloudflare 测速组件的单独结果汇报功能，但测速请求仍会发送至 Cloudflare。</p>
+  <p>开始测速后，应用会传输测试数据，以测量下载速度、上传速度、延迟和抖动。上传的内容是应用临时生成的测试数据，不含你的照片、文件、账号信息或测速历史。测速会消耗流量，使用移动网络可能产生费用。</p>
+  <p><strong>1.2 及更早版本：</strong>沿用 2026 年 12 月 16 日的说明，测速时连接 Cloudflare。Cloudflare 需要处理包括 IP 地址在内的网络请求信息。应用关闭了 Cloudflare 测速组件的单独结果汇报功能，但仍会向 Cloudflare 发送测速请求。</p>
+  <p><strong>1.2.1 版：</strong>下列变化从你安装该版本起适用，不改变旧版的处理方式。</p>
+  <ul>
+    <li><strong>带宽测速：</strong>自动选择服务器时，应用会先向多个候选节点发送小型 HTTPS 请求，比较响应时间，再选择节点测试，遇到故障时可能切换节点。候选服务包括 Cloudflare 及使用 LibreSpeed 的东京节点（librespeed.a573.net）与 Clouvider 的洛杉矶、法兰克福节点。你可以在「设置 → 测速服务器」中指定带宽节点。Cloudflare 的单独结果汇报功能仍然关闭。</li>
+    <li><strong>延迟和丢包检测：</strong>测速时，应用还会向阿里云（223.5.5.5）和腾讯 DNSPod（119.29.29.29）发送少量 Ping 探测包，测量往返时间、抖动和丢包率。部分诊断工具也会向其中一个或两个节点发送探测包。Ping 不会向这些节点提交域名查询，也不会更改设备的 DNS 设置。手动指定带宽节点不影响这些探测。</li>
+  </ul>
+  <p>为响应请求，接收请求的节点会处理来源 IP 地址、请求时间和传输量等网络信息。根据你的位置及所连接的节点，这些信息可能传至其他国家或地区。各服务商如何记录、保留和删除请求信息，取决于其服务规则及适用的隐私政策。</p>
+  <p>如果不希望应用发起这些请求，请勿启动测速或相关诊断。你可以点「取消测速」或「取消检测」停止测试，但无法撤回已发出的请求。</p>
   <h2>广告与隐私选择</h2>
   <p>本应用使用 Google AdMob 提供横幅和插页广告。Google Mobile Ads SDK 可能处理设备标识符、IP 地址及由此推断的大致位置、广告展示和交互信息、性能及诊断信息，以提供广告、衡量效果和维护服务。具体处理受 Google 隐私政策和适用地区的选择约束。</p>
-  <p>应用会根据适用地区显示广告隐私选择，并通过 iOS 的 App Tracking Transparency 请求跟踪权限。如果你拒绝或系统限制跟踪权限，测速功能仍可使用。自 1.2 版起，如果适用的广告隐私选择允许请求广告，Google AdMob 仍可能显示不使用苹果广告标识符（IDFA）的底部横幅。拒绝或受限时，本应用不会加载插页广告；不允许请求广告时，不会展示广告。你可以在 iOS 设置中更改跟踪权限；适用时，也可以在应用内打开广告隐私选项。</p>
-  <h2>记录与删除</h2>
-  <p>测速记录保留在设备中。卸载应用可能删除本地记录；系统备份是否包含这些记录取决于设备及备份设置。</p>
-  <h2>第三方隐私政策</h2>
+  <p>应用会根据适用地区显示广告隐私选择，并通过 iOS 的 App Tracking Transparency 请求跟踪权限。如果你拒绝或系统限制跟踪权限，测速功能仍可使用。自 1.2 版起，如果适用的广告隐私选择允许请求广告，Google AdMob 仍可能显示不使用苹果广告标识符（IDFA）的底部横幅。拒绝或受限时，本应用不会加载插页广告；不允许请求广告时，不会展示广告。</p>
+  <p>如需更改或撤回先前的选择，可在系统「设置 → 隐私与安全性 → 跟踪」中管理跟踪权限。如所在地区提供「广告隐私选项」，也可在应用内调整广告选择。1.2.1 版的入口是「设置 → 广告与隐私 → 广告隐私选项」。</p>
+  <h2>记录、分享与删除</h2>
+  <p>测速历史保存在本机的应用存储中，供你查看和比较，不上传到开发者自有服务器。1.2.1 版可在本机记录测试时间、网络类型、节点、测速结果和曲线数据。只有你主动使用系统分享功能并选择接收方时，所选结果才会通过该功能分享。</p>
+  <p>如需清除本机全部记录，请在设备上选择「删除 App」，而不是保留文稿和数据的「卸载 App」。这也会删除其他本地应用数据。系统备份是否包含历史记录取决于设备及备份设置。删除应用不会删除已分享的结果或第三方已接收的请求记录。你可以通过下列服务商的隐私渠道或本页联系邮箱咨询数据访问和删除事宜。</p>
+  <h2>第三方隐私政策与服务说明</h2>
   <ul>
     <li><a href="https://policies.google.com/privacy">Google 隐私政策</a></li>
     <li><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 隐私政策</a></li>
+    <li><a href="https://librespeed.a573.net/">东京 A573 节点（页面内的 Privacy）</a></li>
+    <li><a href="https://www.clouvider.com/privacy-and-cookies-policy/">Clouvider 隐私与 Cookie 政策</a></li>
+    <li><a href="https://terms.aliyun.com/legal-agreement/terms/suit_bu1_ali_cloud/suit_bu1_ali_cloud202107091605_49213.html">阿里云隐私权政策</a></li>
+    <li><a href="https://cloud.tencent.com/document/product/301/11470">腾讯云隐私保护声明</a></li>
   </ul>
   <h2>联系我们</h2>
   <p>开发者：HUI YANG。有关本政策或应用的问题，请<a href="mailto:leaf1979yezi@gmail.com">通过电子邮件联系我们</a>。</p>
